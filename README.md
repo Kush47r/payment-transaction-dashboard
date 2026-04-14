@@ -17,3 +17,5 @@ Python, SQL, SQLite, Power BI, Pandas
 1. Run payment_transactions.ipynb to generate data and SQL analysis
 2. Load CSV files into Power BI
 3. Build dashboard following project documentation
+## Dashboard Preview
+![Dashboard](dashboard.png)
