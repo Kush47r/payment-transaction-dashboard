@@ -1,0 +1,2 @@
+total_transactions,total_revenue,avg_transaction_value,success_rate,failure_rate,unique_customers
+50000,63621400.09,1500.22,84.82,10.09,9943

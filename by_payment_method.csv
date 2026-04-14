@@ -1,0 +1,6 @@
+payment_method,total_transactions,revenue,success_rate,avg_amount
+Credit Card,17558,22556294.86,84.87,1513.74
+Debit Card,12388,15838081.24,84.83,1507.1
+UPI,10075,12695582.76,84.66,1488.52
+Net Banking,6097,7732167.65,85.11,1490.11
+Wallet,3882,4799273.58,84.49,1463.19
